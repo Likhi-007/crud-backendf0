@@ -1,0 +1,23 @@
+{
+  "name": "devs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Likhi-007/devopsF0.git"
+  },
+  "author": "likhi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Likhi-007/devopsF0/issues"
+  },
+  "homepage": "https://github.com/Likhi-007/devopsF0#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
